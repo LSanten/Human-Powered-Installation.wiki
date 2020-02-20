@@ -23,3 +23,5 @@ We will use ultrasonic atomizers that create a mist when in contact with water. 
 
 We are also looking into splashing water with an under-water fan. Might be a good effect when machine is being overpowered.
 
+An [altornator](https://www.youtube.com/watch?v=cn_Pi2GpBMs) might be a good option for the dynamo piece.
+
