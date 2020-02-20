@@ -1,4 +1,4 @@
-# Inspirations For This Project
+
 
 ## Videos
 [Cyclo Knitter](https://vimeo.com/253411516) at a train station
