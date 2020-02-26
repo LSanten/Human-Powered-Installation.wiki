@@ -5,6 +5,8 @@
 
 [Bicycle Generator ](https://www.youtube.com/watch?v=cn_Pi2GpBMs)using an alternator
 
+[Humanitarian Swing - Pump and Electricity](https://www.youtube.com/watch?v=mG_OfuIY0RQ)
+
 ## Websites
 
 [Human-powered Helicopter - Da Vinci Project](https://en.wikipedia.org/wiki/Human-powered_helicopter)
@@ -13,7 +15,7 @@
 
 [Appropriate Technology - Cottage Industry](http://www.naturalbuildingblog.com/cottage-industry-appropriate-technology/)
 
-Energy-generating Swings<br>
-[Infinity Swing](https://www.offgridenergyindependence.com/articles/8730/energy-generating-infinity-swing) <br>
-[DIY Swing](https://www.instructables.com/id/A-Swing-Set-that-Generates-Electricity/)
+**Energy-generating Swings**<br>
+- [Infinity Swing](https://www.offgridenergyindependence.com/articles/8730/energy-generating-infinity-swing) <br>
+- [DIY Swing](https://www.instructables.com/id/A-Swing-Set-that-Generates-Electricity/) ([Video](https://www.youtube.com/watch?v=1QH9ZMiNqrY))
 
