@@ -7,6 +7,8 @@ This document serves as a collection of sources that we found helpful throughout
 
 [Humanitarian Swing - Pump and Electricity](https://www.youtube.com/watch?v=mG_OfuIY0RQ)
 
+[(Music Fire Table)](https://www.youtube.com/watch?v=2awbKQ2DLRE)
+
 ## Websites
 
 [Human-powered Helicopter - Da Vinci Project](https://en.wikipedia.org/wiki/Human-powered_helicopter)
