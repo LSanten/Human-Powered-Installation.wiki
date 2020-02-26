@@ -5,19 +5,6 @@ To see what inspired us, go to [Inspirations](https://github.com/LSanten/Human-P
 
 # Documentation of General Progress
 
-## 2/26/20
-With this project we want to:
-**Create magic with play (human motion).**
-
-_Appropriate Technology_ is a term that captures rural design thinking that tries to convert human energy into useful work.
-
-- **Visualization of power is important!** Meaning, the more energy is being put into the system, the more it _does_.
-- NEW MAIN IDEA: Round-about carusell that you can find on playgrounds fulfill several of our requirements. They create good amount of energy, several people can use them simultaneously, rotational velocity stays the same throughout use (swings, for instance, dont)
-- Misters create beautiful clouds. Currently not quite sure how to incorporate them...
-
-### Ultrasonic Mist Atomizer
-We ordered the ultrasonic atomizer ([AGPTEK 400mL/H Aluminum Mini Mist Maker](https://www.amazon.com/gp/product/B00PAJXVJS/ref=ppx_yo_dt_b_asin_title_o05_s00?ie=UTF8&psc=1)) from amazon. Input voltage corresponds to the intensity of the mist. It's rated for 24V, but it starts to create a mist around 8V.
-An additional fan blows the mist out of the receptacle. 
 
 
 ## 2/19/2020
@@ -41,5 +28,23 @@ We are also looking into splashing water with an under-water fan. Might be a goo
 
 An [altornator](https://www.youtube.com/watch?v=cn_Pi2GpBMs) might be a good option for the dynamo piece.
 
+## 2/26/20
+With this project we want to:
+**Create magic with play (human motion).**
 
+_Appropriate Technology_ is a term that captures rural design thinking that tries to convert human energy into useful work.
+
+- **Visualization of power is important!** Meaning, the more energy is being put into the system, the more it _does_.
+- NEW MAIN IDEA: Round-about carusell that you can find on playgrounds fulfill several of our requirements. They create good amount of energy, several people can use them simultaneously, rotational velocity stays the same throughout use (swings, for instance, dont)
+- Misters create beautiful clouds. Currently not quite sure how to incorporate them...
+
+### Ultrasonic Mist Atomizer Prototype
+We ordered the ultrasonic atomizer ([AGPTEK 400mL/H Aluminum Mini Mist Maker](https://www.amazon.com/gp/product/B00PAJXVJS/ref=ppx_yo_dt_b_asin_title_o05_s00?ie=UTF8&psc=1)) from amazon. Input voltage corresponds to the intensity of the mist. It's rated for 24V, but it starts to create a mist around 8V.
+An additional fan([Waterproof IP67 12V Fan](https://www.amazon.com/gp/product/B07NZS7BN7/ref=ppx_yo_dt_b_asin_title_o05_s00?ie=UTF8&psc=1)) blows the mist out of the receptacle. 
+
+![Atomizer creates mist](https://github.com/LSanten/Human-Powered-Installation/blob/master/Documentation-Images/atomizer_slow.jpeg)
+_Figure 3: Atomizer creates mist with input voltage of 24V
+
+![Fan blows mist out of recepticle](https://github.com/LSanten/Human-Powered-Installation/blob/master/Documentation-Images/atomizer_fan.jpeg)
+_Figure 4: Fan (V_in 9V) blows mist out of recepticle
 
