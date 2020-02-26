@@ -13,3 +13,5 @@
 
 [Appropriate Technology - Cottage Industry](http://www.naturalbuildingblog.com/cottage-industry-appropriate-technology/)
 
+[Energy-Generating Swing](https://www.offgridenergyindependence.com/articles/8730/energy-generating-infinity-swing)
+
