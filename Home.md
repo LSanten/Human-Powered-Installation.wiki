@@ -35,7 +35,7 @@ With this project we want to:
 _Appropriate Technology_ is a term that captures rural design thinking that tries to convert human energy into useful work.
 
 - **Visualization of power is important!** Meaning, the more energy is being put into the system, the more it _does_.
-- NEW MAIN IDEA: Round-about carusell that you can find on playgrounds fulfill several of our requirements. They create good amount of energy, several people can use them simultaneously, rotational velocity stays the same throughout use (swings, for instance, dont)
+- NEW MAIN IDEA: Round-about carusell that you can find on playgrounds fulfill several of our requirements. They create good amount of energy, several people can use them simultaneously, the direction of rotational velocity stays the same throughout use (swings, for instance, dont)
 - Misters create beautiful clouds. Currently not quite sure how to incorporate them...
 
 ### Ultrasonic Mist Atomizer Prototype
