@@ -29,6 +29,16 @@ We are also looking into splashing water with an under-water fan. Might be a goo
 An [altornator](https://www.youtube.com/watch?v=cn_Pi2GpBMs) might be a good option for the dynamo piece.
 
 ## 2/26/20
+
+### Rotational Playground Structures
+Round-about carousels seem to be fun and efficient. They allow the user to regulate the speed, which will result in different intensities of the effect.
+
+![](https://github.com/LSanten/Human-Powered-Installation/blob/master/Documentation-Images/rotational_swing.jpeg)
+_Figure 3: General concept_
+
+![](https://github.com/LSanten/Human-Powered-Installation/blob/master/Documentation-Images/playground_rotating.jpg)
+_Figure 4: Different types of rotational playground toys_
+### Notes
 With this project we want to:
 **Create magic with play (human motion).**
 
@@ -43,8 +53,8 @@ We ordered the ultrasonic atomizer ([AGPTEK 400mL/H Aluminum Mini Mist Maker](ht
 An additional fan([Waterproof IP67 12V Fan](https://www.amazon.com/gp/product/B07NZS7BN7/ref=ppx_yo_dt_b_asin_title_o05_s00?ie=UTF8&psc=1)) blows the mist out of the receptacle. 
 
 ![Atomizer creates mist](https://github.com/LSanten/Human-Powered-Installation/blob/master/Documentation-Images/atomizer_slow.jpeg)
-_Figure 3: Atomizer creates mist with input voltage of 24V_
+_Figure 5: Atomizer creates mist with input voltage of 24V_
 
 ![Fan blows mist out of receptacle](https://github.com/LSanten/Human-Powered-Installation/blob/master/Documentation-Images/atomizer_fan.jpeg)
-_Figure 4: Fan (V_in 9V) blows mist out of receptacle_
+_Figure 6: Fan (V_in 9V) blows mist out of receptacle_
 
