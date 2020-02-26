@@ -43,8 +43,8 @@ We ordered the ultrasonic atomizer ([AGPTEK 400mL/H Aluminum Mini Mist Maker](ht
 An additional fan([Waterproof IP67 12V Fan](https://www.amazon.com/gp/product/B07NZS7BN7/ref=ppx_yo_dt_b_asin_title_o05_s00?ie=UTF8&psc=1)) blows the mist out of the receptacle. 
 
 ![Atomizer creates mist](https://github.com/LSanten/Human-Powered-Installation/blob/master/Documentation-Images/atomizer_slow.jpeg)
-_Figure 3: Atomizer creates mist with input voltage of 24V
+_Figure 3: Atomizer creates mist with input voltage of 24V_
 
-![Fan blows mist out of recepticle](https://github.com/LSanten/Human-Powered-Installation/blob/master/Documentation-Images/atomizer_fan.jpeg)
-_Figure 4: Fan (V_in 9V) blows mist out of recepticle
+![Fan blows mist out of receptacle](https://github.com/LSanten/Human-Powered-Installation/blob/master/Documentation-Images/atomizer_fan.jpeg)
+_Figure 4: Fan (V_in 9V) blows mist out of receptacle_
 
