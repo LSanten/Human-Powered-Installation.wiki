@@ -1,4 +1,4 @@
-
+This document serves as a collection of sources that we found helpful throughout the entire project. 
 
 ## Videos
 [Cyclo Knitter](https://vimeo.com/253411516) at a train station
