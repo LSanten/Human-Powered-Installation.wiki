@@ -1,9 +1,23 @@
 # WIKI Start 
 Welcome to the Human-Powered-Installation wiki!
 
-To find the inspirational links go to [Inspirations](https://github.com/LSanten/Human-Powered-Installation/wiki/Inspirations/)
+To see what inspired us, go to [Inspirations](https://github.com/LSanten/Human-Powered-Installation/wiki/Inspirations/).
 
 # Documentation of General Progress
+
+## 2/26/20
+With this project we want to:
+**Create magic with play (human motion).**
+
+_Appropriate Technology_ is a term that captures rural design thinking that tries to convert human energy into useful work.
+
+- **Visualization of power is important!** Meaning, the more energy is being put into the system, the more it _does_.
+- NEW MAIN IDEA: Round-about carusell that you can find on playgrounds fulfill several of our requirements. They create good amount of energy, several people can use them simultaneously, rotational velocity stays the same throughout use (swings, for instance, dont)
+- Misters create beautiful clouds. Currently not quite sure how to incorporate them...
+
+### Ultrasonic Mist Atomizer
+We ordered the ultrasonic atomizer ([AGPTEK 400mL/H Aluminum Mini Mist Maker](https://www.amazon.com/gp/product/B00PAJXVJS/ref=ppx_yo_dt_b_asin_title_o05_s00?ie=UTF8&psc=1)) from amazon. Input voltage corresponds to the intensity of the mist. It's rated for 24V, but it starts to create a mist around 8V.
+An additional fan blows the mist out of the receptacle. 
 
 
 ## 2/19/2020
@@ -26,12 +40,6 @@ We will use ultrasonic atomizers that create a mist when in contact with water. 
 We are also looking into splashing water with an under-water fan. Might be a good effect when machine is being overpowered.
 
 An [altornator](https://www.youtube.com/watch?v=cn_Pi2GpBMs) might be a good option for the dynamo piece.
-
-2/26/20
-
-**Create magic with human motion.**
-
-**Appropriate Technology** - This is a term that captures rural design thinking that tries to convert human energy into useful work. 
 
 
 
