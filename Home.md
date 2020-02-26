@@ -27,3 +27,11 @@ We are also looking into splashing water with an under-water fan. Might be a goo
 
 An [altornator](https://www.youtube.com/watch?v=cn_Pi2GpBMs) might be a good option for the dynamo piece.
 
+2/26/20
+
+**Create magic with human motion.**
+
+**Appropriate Technology** - This is a term that captures rural design thinking that tries to convert human energy into useful work. 
+
+
+
