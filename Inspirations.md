@@ -7,3 +7,9 @@
 
 ## Websites
 
+[Human-powered Helicopter - Da Vinci Project](https://en.wikipedia.org/wiki/Human-powered_helicopter)
+
+[Kendall Band - Xylophone in T/Subway Station](https://www.atlasobscura.com/places/kendall-band)
+
+[Appropriate Technology - Cottage Industry](http://www.naturalbuildingblog.com/cottage-industry-appropriate-technology/)
+
