@@ -1,1 +1,1 @@
-by Whitney Xu and Leon Santen
+by Whitney Xu and [Leon Santen](https://leonsanten.com/)
