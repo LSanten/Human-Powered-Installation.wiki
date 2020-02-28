@@ -20,7 +20,7 @@ General concept: Pull down pull cord/ recoil start handle, which creates electri
 _Figure 2: Pull Cord to bike chain to bike free wheel, translates to large wheel with inertia, translates to motor (friction mounted), which creates voltage output_
 
 ### Electrical Part
-We will use ultrasonic atomizers that create a mist when in contact with water. There are different types of mist transducers. Some need to be right be below the water surface, others need to be several centimeters under water. We are current experimenting with different types. 
+We are considering the use of ultrasonic atomizers that create a mist when in contact with water. There are different types of mist transducers. Some need to be right be below the water surface, others need to be several centimeters under water. We are current experimenting with different types. 
 
 We are also looking into splashing water with an under-water fan. Might be a good effect when machine is being overpowered.
 
