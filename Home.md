@@ -1,7 +1,9 @@
 # WIKI Start 
-Welcome to the Human-Powered-Installation wiki!
+Welcome to the Human-Powered-Installation wiki! This art installation is currently in progress. It seeks to create magic through play. Essential parts will be the generation of energy and the magic use of elements, motion, light, and sound.
 
-To see what inspired us, go to [Inspirations](https://github.com/LSanten/Human-Powered-Installation/wiki/Inspirations/). With this wiki, we try to capture our research and progress.
+With this wiki, we try to capture our research and progress.
+
+To see what inspired us, go to [Inspirations](https://github.com/LSanten/Human-Powered-Installation/wiki/Inspirations/). 
 
 # Documentation of General Progress
 
