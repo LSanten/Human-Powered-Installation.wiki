@@ -1,11 +1,9 @@
 # WIKI Start 
 Welcome to the Human-Powered-Installation wiki!
 
-To see what inspired us, go to [Inspirations](https://github.com/LSanten/Human-Powered-Installation/wiki/Inspirations/).
+To see what inspired us, go to [Inspirations](https://github.com/LSanten/Human-Powered-Installation/wiki/Inspirations/). With this wiki, we try to capture our research and progress.
 
 # Documentation of General Progress
-
-
 
 ## 2/19/2020
 
